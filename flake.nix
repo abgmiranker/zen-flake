@@ -16,7 +16,7 @@
         version = "1.17.11b"; # Update this to match the latest release
 
         src = pkgs.fetchurl {
-          url = "https://github.com/zen-browser/desktop/releases/download/${version}/zen.linux-specific.tar.bz2";
+          url = "https://github.com/zen-browser/desktop/releases/download/${version}/zen.linux-x86_64.tar.xz";
           sha256 = "1jh9im1zybqgi02g8azjqdviij1a5633y2byin2x2dasm7hn9lrl"; # You'll need to fill this in
         };
 
